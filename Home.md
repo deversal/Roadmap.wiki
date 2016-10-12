@@ -8,5 +8,6 @@ This wiki is where the latest up to date Roadmap information is. This helps exis
 
 
 *[deversal whitepaper ](https://github.com/deversal/WhitePaper/blob/master/README.md)
+
 *[deversal whitepaper ](https://github.com/deversal/WhitePaper/blob/master/README.md)
 
