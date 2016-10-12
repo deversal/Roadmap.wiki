@@ -7,7 +7,7 @@ This wiki is where the latest up to date Roadmap information is. This helps exis
 ### Here are some external links to quickly get you started:
 
 
-*[deversal whitepaper ](https://github.com/deversal/WhitePaper/blob/master/README.md)
+[deversal whitepaper ](https://github.com/deversal/WhitePaper/blob/master/README.md)
 
-*[deversal whitepaper ](https://github.com/deversal/WhitePaper/blob/master/README.md)
+
 
